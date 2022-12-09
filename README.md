@@ -24,7 +24,7 @@ internal class Program
         
         Console.Title = "Работаем с 2-мерным массивом";
         Console.WriteLine("Исходный массив:");
-        Random rnd = new();
+        Random rnd = new Random();
         int[,] nums = new int[numberRow, numberCol];
 
         // Заполнение массива случайными числами
